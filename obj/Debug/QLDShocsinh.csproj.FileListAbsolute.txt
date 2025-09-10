@@ -1,0 +1,7 @@
+C:\Mac\Home\Documents\QLDShocsinh\QLDShocsinh\bin\Debug\QLDShocsinh.exe.config
+C:\Mac\Home\Documents\QLDShocsinh\QLDShocsinh\bin\Debug\QLDShocsinh.exe
+C:\Mac\Home\Documents\QLDShocsinh\QLDShocsinh\bin\Debug\QLDShocsinh.pdb
+C:\Mac\Home\Documents\QLDShocsinh\QLDShocsinh\obj\Debug\QLDShocsinh.csprojAssemblyReference.cache
+C:\Mac\Home\Documents\QLDShocsinh\QLDShocsinh\obj\Debug\QLDShocsinh.csproj.CoreCompileInputs.cache
+C:\Mac\Home\Documents\QLDShocsinh\QLDShocsinh\obj\Debug\QLDShocsinh.exe
+C:\Mac\Home\Documents\QLDShocsinh\QLDShocsinh\obj\Debug\QLDShocsinh.pdb
